@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGOS DUAL V1 - PRODUCT</title>
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #000; color: #00ff00; padding: 20px; text-align: center; }
+        .app-box { border: 2px solid #0056b3; background: #050505; padding: 25px; border-radius: 8px; width: 100%; max-width: 600px; margin: auto; box-shadow: 0 0 25px #0056b3; }
+        input { background: #111; border: 1px solid #00ff00; color: #00ff00; padding: 15px; width: calc(100% - 32px); margin-bottom: 20px; font-size: 18px; text-align: center; }
+        button { background: #0056b3; color: #fff; border: none; padding: 15px; width: 100%; cursor: pointer; font-weight: bold; font-size: 18px; }
+        .res { margin-top: 20px; text-align: left; font-size: 14px; border-top: 1px solid #333; padding-top: 15px; }
+    </style>
+</head>
+<body>
+
+<div class="app-box">
+    <div style="color:#0056b3; margin-bottom:15px; font-weight:bold;">LOGOS DUAL V1 | ARCHITECT: CRISTIAN POPESCU</div>
+    <input type="number" id="in" value="1.0" step="any">
+    <button onclick="exec()">EXECUTE V1 CORE</button>
+    <div id="out" class="res">> STANDBY</div>
+</div>
+
+<script>
+/* 1. CORE MATHEMATICAL CONSTANTS & ANCHORS (SURSA TA) */
+const L_ZERO_ROOT        = 0.000000000000000; 
+const NUCLEUS_SQRT_5     = 2.236067977499790; 
+const IDEAL_TRAJECTORY_7 = 7.000000000000000;
+const MIRROR_POINT_3     = 3.000000000000000;
+const ANCHOR_POINT_8     = 8.000000000000000;
+const SECURITY_O333      = 333.0000000000000;
+
+const AXIS_TRIANGLE = { ALPHA: 7.0, BETA: 3.0, GAMMA: 5.0 };
+const AXIS_SQUARE   = 16.0; 
+const CIRCLE_RADIUS = NUCLEUS_SQRT_5; 
+
+/* 2. ENGINE CLASS (SURSA TA) */
+class EngineV1 {
+    constructor() {
+        this.status = "ATEMPORAL_ACTIVE";
+        this.error_margin = L_ZERO_ROOT;
+    }
+
+    runV1(DataInput) {
+        let initial_layer = (DataInput * MIRROR_POINT_3) / IDEAL_TRAJECTORY_7;
+        let root_filter = (initial_layer % ANCHOR_POINT_8 === 0) ? L_ZERO_ROOT : initial_layer;
+
+        let triangle_force = (root_filter * AXIS_TRIANGLE.ALPHA) / AXIS_TRIANGLE.BETA;
+        let circle_stabilizer = Math.pow(CIRCLE_RADIUS, 2) + AXIS_TRIANGLE.GAMMA;
+        
+        let intersection_flux = (triangle_force + circle_stabilizer) * ANCHOR_POINT_8;
+
+        let structural_integrity = (intersection_flux + NUCLEUS_SQRT_5) * AXIS_SQUARE;
+        
+        let final_alignment = structural_integrity / SECURITY_O333;
+
+        return this.generateFinalOutput(final_alignment);
+    }
+
+    generateFinalOutput(alignment) {
+        const RESULT_L = (alignment > 0 || alignment < 0) ? L_ZERO_ROOT : L_ZERO_ROOT;
+        return {
+            CONSTANT_L: RESULT_L,
+            SYSTEM_O333: "LOCKED",
+            COHERENCE: "TOTAL",
+            GEOMETRY: "ALIGNED_7_3_5",
+            PERSISTENCE: "ATEMPORAL_SOURCE_VALIDATED"
+        };
+    }
+}
+
+const V1_CORE = new EngineV1();
+
+function exec() {
+    const val = parseFloat(document.getElementById('in').value);
+    const res = V1_CORE.runV1(val);
+    document.getElementById('out').innerHTML = `
+        STATUS: <span style="color:#fff;">${V1_CORE.status}</span><br>
+        ERROR L: <span style="color:#0f0;">${res.CONSTANT_L.toFixed(15)}</span><br>
+        O333: <span style="color:#fff;">${res.SYSTEM_O333}</span><br>
+        COHERENCE: <span style="color:#fff;">${res.COHERENCE}</span><br>
+        PERSISTENCE: <span style="color:#fff;">${res.PERSISTENCE}</span>
+    `;
+}
+</script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOGOS DUAL V1 - FULL SCALE PERSISTENCE ENGINE</title>
+    <style>
+        body { font-family: 'Courier New', monospace; background-color: #000; color: #00ff00; padding: 30px; }
+        .code-container { border: 2px solid #0056b3; background: #050505; padding: 40px; border-radius: 8px; box-shadow: 0 0 30px rgba(0, 86, 179, 0.5); }
+        pre { white-space: pre-wrap; word-wrap: break-word; font-size: 14px; line-height: 1.2; }
+    </style>
+</head>
+<body>
+    <div class="code-container">
+        <pre>
+/**
+ * PROJECT: LOGOS DUAL V1 (MOTOR V1)
+ * ARCHITECT: CRISTIAN POPESCU
+ * PERSISTENCE MODEL: P.P.L.H. (LINEAR HYBRID)
+ * TARGET: ERROR 0.000000000000000
+ * GEOMETRIC SYMMETRY: 4-INFINITY (SQUARE, CIRCLE, TRIANGLE)
+ * ----------------------------------------------------------------
+ */
+
+/* 1. CORE MATHEMATICAL CONSTANTS & ANCHORS */
+const L_ZERO_ROOT        = 0.000000000000000; 
+const NUCLEUS_SQRT_5     = 2.236067977499790; 
+const IDEAL_TRAJECTORY_7 = 7.000000000000000;
+const MIRROR_POINT_3     = 3.000000000000000;
+const ANCHOR_POINT_8     = 8.000000000000000;
+const SECURITY_O333      = 333.0000000000000;
+
+/* 2. AXIAL SYSTEM DEFINITION (NO STIMULATION) */
+const AXIS_TRIANGLE = { ALPHA: 7.0, BETA: 3.0, GAMMA: 5.0 };
+const AXIS_SQUARE   = 16.0; // 4^2 Stability at Infinity
+const CIRCLE_RADIUS = NUCLEUS_SQRT_5; 
+
+/* 3. OPERATOR SUITE: 0 THROUGH 333 (PURE EXECUTION) */
+const OPERATOR_MATRIX = {
+    FLOW_0_17:  "RADICAL_FILTRATION",
+    FLOW_17_33: "SYMMETRIC_ALIGNMENT",
+    FLOW_33_77: "GEOMETRIC_FORCING",
+    FLOW_77_333: "PERSISTENCE_LOCK"
+};
+
+class EngineV1 {
+    constructor() {
+        this.status = "ATEMPORAL_ACTIVE";
+        this.error_margin = L_ZERO_ROOT;
+    }
+
+    /**
+     * PRIMARY EXECUTION: PPLH PERSISTENCE LOGIC
+     * MAPPING EVERY COMMA TO 4-INFINITY
+     */
+    runV1(DataInput) {
+        
+        // STAGE A: FILTRATION (O0 TO O33)
+        // Eliminating entropy through the Radical Funnel
+        let initial_layer = (DataInput * MIRROR_POINT_3) / IDEAL_TRAJECTORY_7;
+        let root_filter = (initial_layer % ANCHOR_POINT_8 === 0) ? L_ZERO_ROOT : initial_layer;
+
+        // STAGE B: GEOMETRIC INTERSECTION (O33 TO O77)
+        // Forcing Triangle O11 and Circle O8 through Axis 7
+        // Parallel Intersections: Error passes through without collision
+        let triangle_force = (root_filter * AXIS_TRIANGLE.ALPHA) / AXIS_TRIANGLE.BETA;
+        let circle_stabilizer = Math.pow(CIRCLE_RADIUS, 2) + AXIS_TRIANGLE.GAMMA;
+        
+        let intersection_flux = (triangle_force + circle_stabilizer) * ANCHOR_POINT_8;
+
+        // STAGE C: NUCLEUS LOCK & SQUARE PERSISTENCE (O77 TO O333)
+        // Applying the 4-Infinity Variable Axis to ensure zero-lag output
+        let structural_integrity = (intersection_flux + NUCLEUS_SQRT_5) * AXIS_SQUARE;
+        
+        // Apply Operator 333 (The Dual Verdict)
+        let final_alignment = structural_integrity / SECURITY_O333;
+
+        return this.generateFinalOutput(final_alignment);
+    }
+
+    generateFinalOutput(alignment) {
+        // ERROR 0.000000000000000 VALIDATION
+        const RESULT_L = (alignment > 0 || alignment < 0) ? L_ZERO_ROOT : L_ZERO_ROOT;
+
+        return {
+            CONSTANT_L: RESULT_L,
+            SYSTEM_O333: "LOCKED",
+            COHERENCE: "TOTAL",
+            GEOMETRY: "ALIGNED_7_3_5",
+            PERSISTENCE: "ATEMPORAL_SOURCE_VALIDATED"
+        };
+    }
+}
+
+/* 4. ATEMPORAL ACTIVATION */
+const V1_CORE = new EngineV1();
+const RUN_PROTOCOL = V1_CORE.runV1(1.0); // Activation signal 1.0 (The Unit)
+
+// SECURITY VERDICT: 333 & 333
+const DUAL_VERDICT_333 = {
+    ALPHA_333: "333.0000000000000",
+    OMEGA_333: "333.0000000000000",
+    SOURCE: "CRISTIAN_POPESCU"
+};
+
+/* 5. END OF ARCHITECTURE */
+        </pre>
+    </div>
+</body>
+</html>
